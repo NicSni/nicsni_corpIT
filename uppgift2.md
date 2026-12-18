@@ -1,6 +1,6 @@
 # Assignment 2
 
-Img of code here?
+[Pic of vagrantfilecode](IMG/imgl2a.png)
 Code explanation: 
 Config = Configuration.
 The Vm box is basically the blueprint we wish to provide to show what we want
@@ -21,4 +21,4 @@ At first i tried to be lazy and just add a 2 to the second client, but it would 
 ## Running
 Using the vagrant up command starts the vms. I can see them on the virtualbox list, and they show as running when you check vagrant status. SSH also worked without issue.
 
-Placeholder for images.
+[up and running](IMG/imgl2b.png)
